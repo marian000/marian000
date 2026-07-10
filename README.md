@@ -5,7 +5,7 @@
 
 <p align="center">
 <a href="https://velodev.vercel.app">🌐 Portfolio</a> ·
-<a href="https://cosul-local.ro">🛒 Coșul Local (live)</a> ·
+<a href="https://app.cosul-local.ro">🛒 Coșul Local (live)</a> ·
 <a href="mailto:marian93nes@gmail.com">✉️ Email</a>
 </p>
 
@@ -38,7 +38,7 @@
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[Coșul Local](https://cosul-local.ro)** | Marketplace connecting local producers with customers | Next.js · Supabase · Stripe |
+| **[Coșul Local](https://app.cosul-local.ro)** | Marketplace connecting local producers with customers | Next.js · Supabase · Stripe |
 | **[VeloDev](https://velodev.vercel.app)** | Engineering portfolio & case studies | Next.js · React |
 | **Investment Analysis Tools** | Full-stack stock analysis with AI-generated insights | Next.js · React Native · Gemini |
 | **Headless WordPress migrations** | Moved client sites to a Next.js + WP headless stack for max speed | Next.js · WordPress · GraphQL |
