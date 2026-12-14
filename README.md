@@ -1,53 +1,30 @@
-<h1 align="center">Hi, I'm Marian 👋</h1>
-<h3 align="center">Senior Full-Stack Developer · Next.js · React · WordPress</h3>
+# Marian Putirac
 
-<p align="center">10+ years building high-performance web apps, SaaS platforms and e-commerce stores for startups and brands across the UK & Europe.</p>
+**Senior Full-Stack Developer · React, Next.js, TypeScript & WordPress**
 
-<p align="center">
-<a href="https://velodev.vercel.app">🌐 Portfolio</a> ·
-<a href="https://app.cosul-local.ro">🛒 Coșul Local (live)</a> ·
-<a href="mailto:marian93nes@gmail.com">✉️ Email</a>
-</p>
+I’ve spent 10+ years building web applications and online stores for startups and brands across the UK and Europe. My work ranges from SaaS dashboards and product configurators to marketplaces like [Coșul Local](https://app.cosul-local.ro).
 
----
+[Portfolio](https://velodev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/marian-putirac-b7a3bab7/) · [Email](mailto:marian93nes@gmail.com)
 
-### 🚀 What I do
+## Selected work
 
-- ⚡ **Web apps & SaaS** in Next.js / React — dashboards, marketplaces, product configurators
-- 🧩 **Custom & headless WordPress** (Next.js + WP) for speed and security
-- 🛒 **WooCommerce** stores with custom features and integrations
-- 📱 **React Native** mobile apps for iOS & Android
-- 🤖 **AI integrations** (OpenAI, Gemini, Claude) for smart product features
+- **[Coșul Local](https://app.cosul-local.ro)** connects local producers with customers. I worked on the marketplace using Next.js, Supabase and Stripe.
+- **Headless WordPress migrations** — I moved client sites to Next.js while keeping WordPress as the content editor. The frontend fetches content through GraphQL.
+- **Investment Analysis Tools** — I worked on web and mobile tools that pair stock data with AI-generated analysis using Next.js, React Native and Gemini.
+- **[VeloDev](https://velodev.vercel.app)** is my portfolio of projects and case studies, built with Next.js and React.
 
-### 🛠️ Tech stack
+## Public code
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+Most of my recent client work is under NDA. Here are two public projects you can explore directly.
 
-### 📌 Featured work
+- [Markdown Reader](https://github.com/marian000/markdown-reader) — a Markdown reader for macOS and Android.
+- [What to Cook](https://github.com/marian000/what-to-cook) — a tool for finding meal ideas based on ingredients you already have.
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[Coșul Local](https://app.cosul-local.ro)** | Marketplace connecting local producers with customers | Next.js · Supabase · Stripe |
-| **[VeloDev](https://velodev.vercel.app)** | Engineering portfolio & case studies | Next.js · React |
-| **Investment Analysis Tools** | Full-stack stock analysis with AI-generated insights | Next.js · React Native · Gemini |
-| **Headless WordPress migrations** | Moved client sites to a Next.js + WP headless stack for max speed | Next.js · WordPress · GraphQL |
+## Tools I use
 
-> Most recent client work lives in private repos under NDA — the links above are live products you can explore.
+- **Web and mobile** — TypeScript, JavaScript, React, Next.js, Tailwind CSS, React Native and Expo
+- **Backend and data** — Node.js, PHP, PostgreSQL, Supabase and GraphQL
+- **Commerce and content** — WordPress, WooCommerce and Stripe
+- **AI integrations** — OpenAI, Gemini and Claude
 
-### 📫 Let's work together
-
-- 🌐 Portfolio — **[velodev.vercel.app](https://velodev.vercel.app)**
-- 💼 Available for **freelance & full-time** roles
-- 📍 Based in Galați, Romania — working with clients worldwide
-- ✉️ **marian93nes@gmail.com**
+Based in Galați, Romania. Open to full-time roles and freelance projects. [Get in touch](mailto:marian93nes@gmail.com).
